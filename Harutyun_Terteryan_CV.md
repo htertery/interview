@@ -1,6 +1,6 @@
 # Harutyun Terteryan
 **Experienced Full-Stack Engineer | System Architecture & AI Orchestration**  
-Redmond, WA | harroot@gmail.com | www.linkedin.com/in/htertery
+Redmond, WA | harutyun.work@outlook.com | www.linkedin.com/in/htertery
 
 ---
 
@@ -13,6 +13,14 @@ Experienced Full-Stack Engineer specializing in high-scale system architecture. 
 * **Architectural Design:** System Architecture & Design • Event-Driven Systems • Cloud-Native Microservices • Distributed Task Scheduling
 * **AI & Automation:** AI Agent Orchestration • Workflow Accuracy Evaluation • Autonomous Decision Auditing • Agentic Loop Engineering
 * **Operations & Optimization:** CI/CD & Servicing Pipeline Validation • Infrastructure Cost Optimization • Algorithmic Efficiency • Performance Engineering
+
+---
+
+### **Selected Technical Skills**
+* **Languages & Frameworks:** C# • .NET • Blazor • PWA • Java • Spring • JavaScript • TypeScript • Angular • React
+* **Architecture & APIs:** Microservices • Event-Driven Systems • REST APIs • LoopBack • Kong • Azure Service Bus
+* **Cloud & DevOps:** Azure • AKS • Kubernetes • Azure DevOps • CI/CD • Docker • Git • Observability
+* **Databases:** SQL Server • PostgreSQL • MongoDB • MySQL • Cosmos DB
 
 ---
 
