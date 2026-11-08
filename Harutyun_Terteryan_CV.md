@@ -21,6 +21,7 @@ Experienced Full-Stack Engineer specializing in high-scale system architecture. 
 * **Architecture & APIs:** Microservices • Event-Driven Systems • REST APIs • LoopBack • Kong • Azure Service Bus
 * **Cloud & DevOps:** Azure • AKS • Kubernetes • Azure DevOps • CI/CD • Docker • Git • Observability
 * **Databases:** SQL Server • PostgreSQL • MongoDB • MySQL • Cosmos DB
+* **Automation Platforms:** Azure Durable Functions • Power Platform • n8n • Make • Zapier
 
 ---
 
