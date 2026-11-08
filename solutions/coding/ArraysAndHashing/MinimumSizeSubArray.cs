@@ -32,32 +32,24 @@ public static class MinimumSizeSubArray
 
     private static int GetMinSizeOfSubArray(int[] array, int targetSum)
     {
-        if (array == null || array.Length == 0) return 0;
+        if (array == null || array.Length == 0 || targetSum <= 0) return 0;
 
-        // [2,3,1,2,4,3], 7
-
-        int size = array.Length + 1;
-
+        int minimumSize = array.Length + 1;
         int left = 0;
-        int right = 0;
-        int sum = array[0];
+        int sum = 0;
 
-        while (left < array.Length)
+        for (int right = 0; right < array.Length; right++)
         {
-            if (sum >= targetSum)
+            sum += array[right];
+
+            while (sum >= targetSum)
             {
-                size = Math.Min(size, right - left + 1);
+                minimumSize = Math.Min(minimumSize, right - left + 1);
                 sum -= array[left];
                 left++;
             }
-
-            if(right < array.Length - 1)
-            {
-                sum += array[right];
-                right++;
-            }
         }
 
-        return size;
+        return minimumSize > array.Length ? 0 : minimumSize;
     }
 }

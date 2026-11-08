@@ -48,3 +48,6 @@ if (filter == "all" || filter == "longestIncSub")
 
 if (filter == "all" || filter == "arrayminsizesum")
     MinimumSizeSubArray.RunTests();
+
+if (filter == "all" || filter == "twosum")
+    TwoSum.RunTests();
